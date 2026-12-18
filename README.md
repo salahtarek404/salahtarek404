@@ -1,7 +1,7 @@
 # Hi, I'm Salah 👋
 
 
-AI/ML engineer and Flutter developer, studying Computer Science at Nile University (GPA 3.92/4.0, graduating May 2027).  
+AI/ML engineer and Flutter developer, studying Computer Science at Nile University (graduating May 2027).  
 I build machine-learning pipelines and the apps around them, and I'm in the Microsoft ML Engineer track at DEPI.  
 Based in Giza, Egypt. Open to ML and software engineering internships and junior roles.
 
