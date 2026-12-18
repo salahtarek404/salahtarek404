@@ -29,5 +29,5 @@ Based in Giza, Egypt. Open to ML and software engineering internships and junior
 ## Contact
 
 
-[LinkedIn](https://www.linkedin.com/in/salaheldinm) · [Email](mailto:Salahelzanaty101@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/salaheldin404) · [Email](mailto:Salahelzanaty101@gmail.com)
 
